@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin • Velkan Threads</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="brand">Admin - Velkan Threads</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Multi-admin (Firebase Auth)</h2>
+
+    <!-- Simple auth form using Firebase Auth (email/password). Replace firebaseConfig below. -->
+    <section class="card">
+      <h3>Sign In / Register</h3>
+      <input id="email" placeholder="admin@example.com" />
+      <input id="password" type="password" placeholder="password" />
+      <div class="row">
+        <button id="signup">Register</button>
+        <button id="signin">Sign in</button>
+        <button id="signout" style="display:none">Sign out</button>
+      </div>
+      <p id="authStatus" class="muted"></p>
+    </section>
+
+    <section id="adminPanel" class="card" style="display:none">
+      <h3>Products — Add</h3>
+      <input id="p_name" placeholder="Product name" />
+      <input id="p_price" placeholder="Price (number)" />
+      <input id="p_image" placeholder="Image filename (place in /images/)" />
+      <button id="addProduct">Add Product</button>
+      <hr/>
+      <h3>Products — Manage</h3>
+      <div id="adminProducts" class="grid"></div>
+    </section>
+
+    <p class="muted">This is a starter admin panel that uses Firestore. Replace firebaseConfig in <code>script.js</code> with your project's config and enable Firestore & Auth in Firebase console.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
